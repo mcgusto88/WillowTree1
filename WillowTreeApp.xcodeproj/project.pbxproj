@@ -1,0 +1,598 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CACA398E2E5B8CF9000DECFA /* WillowTreeAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA398D2E5B8CF9000DECFA /* WillowTreeAppApp.swift */; };
+		CACA39902E5B8CF9000DECFA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA398F2E5B8CF9000DECFA /* ContentView.swift */; };
+		CACA39922E5B8CFD000DECFA /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CACA39912E5B8CFD000DECFA /* Assets.xcassets */; };
+		CACA39952E5B8CFD000DECFA /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CACA39942E5B8CFD000DECFA /* Preview Assets.xcassets */; };
+		CACA399F2E5B8CFD000DECFA /* WillowTreeAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA399E2E5B8CFD000DECFA /* WillowTreeAppTests.swift */; };
+		CACA39A92E5B8CFD000DECFA /* WillowTreeAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA39A82E5B8CFD000DECFA /* WillowTreeAppUITests.swift */; };
+		CACA39AB2E5B8CFD000DECFA /* WillowTreeAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA39AA2E5B8CFD000DECFA /* WillowTreeAppUITestsLaunchTests.swift */; };
+		CACA39BC2E5BA049000DECFA /* TestDataPeople.swift in Sources */ = {isa = PBXBuildFile; fileRef = CACA39BB2E5BA049000DECFA /* TestDataPeople.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CACA399B2E5B8CFD000DECFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CACA39822E5B8CF9000DECFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CACA39892E5B8CF9000DECFA;
+			remoteInfo = WillowTreeApp;
+		};
+		CACA39A52E5B8CFD000DECFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CACA39822E5B8CF9000DECFA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CACA39892E5B8CF9000DECFA;
+			remoteInfo = WillowTreeApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		CACA398A2E5B8CF9000DECFA /* WillowTreeApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WillowTreeApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CACA398D2E5B8CF9000DECFA /* WillowTreeAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WillowTreeAppApp.swift; sourceTree = "<group>"; };
+		CACA398F2E5B8CF9000DECFA /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		CACA39912E5B8CFD000DECFA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CACA39942E5B8CFD000DECFA /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		CACA399A2E5B8CFD000DECFA /* WillowTreeAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WillowTreeAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CACA399E2E5B8CFD000DECFA /* WillowTreeAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WillowTreeAppTests.swift; sourceTree = "<group>"; };
+		CACA39A42E5B8CFD000DECFA /* WillowTreeAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WillowTreeAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CACA39A82E5B8CFD000DECFA /* WillowTreeAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WillowTreeAppUITests.swift; sourceTree = "<group>"; };
+		CACA39AA2E5B8CFD000DECFA /* WillowTreeAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WillowTreeAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		CACA39BB2E5BA049000DECFA /* TestDataPeople.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TestDataPeople.swift; sourceTree = "<group>"; };
+		CACA39BD2E5BA4D1000DECFA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CACA39872E5B8CF9000DECFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39972E5B8CFD000DECFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39A12E5B8CFD000DECFA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CACA39812E5B8CF9000DECFA = {
+			isa = PBXGroup;
+			children = (
+				CACA398C2E5B8CF9000DECFA /* WillowTreeApp */,
+				CACA399D2E5B8CFD000DECFA /* WillowTreeAppTests */,
+				CACA39A72E5B8CFD000DECFA /* WillowTreeAppUITests */,
+				CACA398B2E5B8CF9000DECFA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CACA398B2E5B8CF9000DECFA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CACA398A2E5B8CF9000DECFA /* WillowTreeApp.app */,
+				CACA399A2E5B8CFD000DECFA /* WillowTreeAppTests.xctest */,
+				CACA39A42E5B8CFD000DECFA /* WillowTreeAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CACA398C2E5B8CF9000DECFA /* WillowTreeApp */ = {
+			isa = PBXGroup;
+			children = (
+				CACA39BD2E5BA4D1000DECFA /* Info.plist */,
+				CACA39BB2E5BA049000DECFA /* TestDataPeople.swift */,
+				CACA398D2E5B8CF9000DECFA /* WillowTreeAppApp.swift */,
+				CACA398F2E5B8CF9000DECFA /* ContentView.swift */,
+				CACA39912E5B8CFD000DECFA /* Assets.xcassets */,
+				CACA39932E5B8CFD000DECFA /* Preview Content */,
+			);
+			path = WillowTreeApp;
+			sourceTree = "<group>";
+		};
+		CACA39932E5B8CFD000DECFA /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				CACA39942E5B8CFD000DECFA /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		CACA399D2E5B8CFD000DECFA /* WillowTreeAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				CACA399E2E5B8CFD000DECFA /* WillowTreeAppTests.swift */,
+			);
+			path = WillowTreeAppTests;
+			sourceTree = "<group>";
+		};
+		CACA39A72E5B8CFD000DECFA /* WillowTreeAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				CACA39A82E5B8CFD000DECFA /* WillowTreeAppUITests.swift */,
+				CACA39AA2E5B8CFD000DECFA /* WillowTreeAppUITestsLaunchTests.swift */,
+			);
+			path = WillowTreeAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CACA39892E5B8CF9000DECFA /* WillowTreeApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CACA39AE2E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeApp" */;
+			buildPhases = (
+				CACA39862E5B8CF9000DECFA /* Sources */,
+				CACA39872E5B8CF9000DECFA /* Frameworks */,
+				CACA39882E5B8CF9000DECFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WillowTreeApp;
+			productName = WillowTreeApp;
+			productReference = CACA398A2E5B8CF9000DECFA /* WillowTreeApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CACA39992E5B8CFD000DECFA /* WillowTreeAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CACA39B12E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeAppTests" */;
+			buildPhases = (
+				CACA39962E5B8CFD000DECFA /* Sources */,
+				CACA39972E5B8CFD000DECFA /* Frameworks */,
+				CACA39982E5B8CFD000DECFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CACA399C2E5B8CFD000DECFA /* PBXTargetDependency */,
+			);
+			name = WillowTreeAppTests;
+			productName = WillowTreeAppTests;
+			productReference = CACA399A2E5B8CFD000DECFA /* WillowTreeAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		CACA39A32E5B8CFD000DECFA /* WillowTreeAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CACA39B42E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeAppUITests" */;
+			buildPhases = (
+				CACA39A02E5B8CFD000DECFA /* Sources */,
+				CACA39A12E5B8CFD000DECFA /* Frameworks */,
+				CACA39A22E5B8CFD000DECFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CACA39A62E5B8CFD000DECFA /* PBXTargetDependency */,
+			);
+			name = WillowTreeAppUITests;
+			productName = WillowTreeAppUITests;
+			productReference = CACA39A42E5B8CFD000DECFA /* WillowTreeAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CACA39822E5B8CF9000DECFA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					CACA39892E5B8CF9000DECFA = {
+						CreatedOnToolsVersion = 14.2;
+					};
+					CACA39992E5B8CFD000DECFA = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = CACA39892E5B8CF9000DECFA;
+					};
+					CACA39A32E5B8CFD000DECFA = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = CACA39892E5B8CF9000DECFA;
+					};
+				};
+			};
+			buildConfigurationList = CACA39852E5B8CF9000DECFA /* Build configuration list for PBXProject "WillowTreeApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CACA39812E5B8CF9000DECFA;
+			productRefGroup = CACA398B2E5B8CF9000DECFA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CACA39892E5B8CF9000DECFA /* WillowTreeApp */,
+				CACA39992E5B8CFD000DECFA /* WillowTreeAppTests */,
+				CACA39A32E5B8CFD000DECFA /* WillowTreeAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CACA39882E5B8CF9000DECFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACA39952E5B8CFD000DECFA /* Preview Assets.xcassets in Resources */,
+				CACA39922E5B8CFD000DECFA /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39982E5B8CFD000DECFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39A22E5B8CFD000DECFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CACA39862E5B8CF9000DECFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACA39902E5B8CF9000DECFA /* ContentView.swift in Sources */,
+				CACA398E2E5B8CF9000DECFA /* WillowTreeAppApp.swift in Sources */,
+				CACA39BC2E5BA049000DECFA /* TestDataPeople.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39962E5B8CFD000DECFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACA399F2E5B8CFD000DECFA /* WillowTreeAppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CACA39A02E5B8CFD000DECFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CACA39AB2E5B8CFD000DECFA /* WillowTreeAppUITestsLaunchTests.swift in Sources */,
+				CACA39A92E5B8CFD000DECFA /* WillowTreeAppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CACA399C2E5B8CFD000DECFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CACA39892E5B8CF9000DECFA /* WillowTreeApp */;
+			targetProxy = CACA399B2E5B8CFD000DECFA /* PBXContainerItemProxy */;
+		};
+		CACA39A62E5B8CFD000DECFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CACA39892E5B8CF9000DECFA /* WillowTreeApp */;
+			targetProxy = CACA39A52E5B8CFD000DECFA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CACA39AC2E5B8CFD000DECFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CACA39AD2E5B8CFD000DECFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CACA39AF2E5B8CFD000DECFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WillowTreeApp/Preview Content\"";
+				DEVELOPMENT_TEAM = YEK62429B9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WillowTreeApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CACA39B02E5B8CFD000DECFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WillowTreeApp/Preview Content\"";
+				DEVELOPMENT_TEAM = YEK62429B9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WillowTreeApp/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CACA39B22E5B8CFD000DECFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YEK62429B9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WillowTreeApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WillowTreeApp";
+			};
+			name = Debug;
+		};
+		CACA39B32E5B8CFD000DECFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YEK62429B9;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WillowTreeApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WillowTreeApp";
+			};
+			name = Release;
+		};
+		CACA39B52E5B8CFD000DECFA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YEK62429B9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WillowTreeApp;
+			};
+			name = Debug;
+		};
+		CACA39B62E5B8CFD000DECFA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YEK62429B9;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = test123.WillowTreeAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WillowTreeApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CACA39852E5B8CF9000DECFA /* Build configuration list for PBXProject "WillowTreeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACA39AC2E5B8CFD000DECFA /* Debug */,
+				CACA39AD2E5B8CFD000DECFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CACA39AE2E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACA39AF2E5B8CFD000DECFA /* Debug */,
+				CACA39B02E5B8CFD000DECFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CACA39B12E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACA39B22E5B8CFD000DECFA /* Debug */,
+				CACA39B32E5B8CFD000DECFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CACA39B42E5B8CFD000DECFA /* Build configuration list for PBXNativeTarget "WillowTreeAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CACA39B52E5B8CFD000DECFA /* Debug */,
+				CACA39B62E5B8CFD000DECFA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CACA39822E5B8CF9000DECFA /* Project object */;
+}
